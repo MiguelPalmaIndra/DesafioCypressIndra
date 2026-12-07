@@ -1,0 +1,22 @@
+{
+  "newProduct": {
+    "name": "Teclado de prueba",
+    "sku": "TEST-KEY-001",
+    "category": "Informática",
+    "supplier": "Proveedor de pruebas",
+    "quantity": 9,
+    "minimum": 3,
+    "price": 125.5,
+    "location": "Estante QA"
+  },
+  "duplicateSkuProduct": {
+    "name": "Producto duplicado",
+    "sku": "NOTE-001",
+    "category": "Informática",
+    "supplier": "Proveedor de pruebas",
+    "quantity": 2,
+    "minimum": 1,
+    "price": 50,
+    "location": "Estante QA"
+  }
+}

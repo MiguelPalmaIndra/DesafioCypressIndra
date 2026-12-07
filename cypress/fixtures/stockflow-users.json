@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "email": "admin@stockflow.com",
+    "password": "123456",
+    "name": "Administrador"
+  },
+  "invalid": {
+    "email": "no-existe@stockflow.com",
+    "password": "incorrecta"
+  },
+  "newUser": {
+    "name": "Operador de pruebas",
+    "email": "operador.qa@stockflow.com",
+    "role": "Operador",
+    "password": "clave123",
+    "confirmation": "clave123"
+  },
+  "passwordMismatchUser": {
+    "name": "Usuario con error",
+    "email": "error.qa@stockflow.com",
+    "role": "Operador",
+    "password": "clave123",
+    "confirmation": "otra456"
+  }
+}

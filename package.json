@@ -1,10 +1,11 @@
 {
   "name": "desafiocypressindra",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Automatización E2E de StockFlow con Cypress",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
   },
   "repository": {
     "type": "git",
