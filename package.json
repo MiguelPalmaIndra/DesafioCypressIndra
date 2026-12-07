@@ -1,0 +1,24 @@
+{
+  "name": "desafiocypressindra",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MiguelPalmaIndra/DesafioCypressIndra.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MiguelPalmaIndra/DesafioCypressIndra/issues"
+  },
+  "homepage": "https://github.com/MiguelPalmaIndra/DesafioCypressIndra#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
